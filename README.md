@@ -196,7 +196,7 @@ flashloan-demo/
 │   └── FlashLoan.t.sol        # Fork 测试
 ├── lib/
 │   └── openzeppelin-contracts/
-├── .env                       # 环境变量（不要提交到 GitHub！）
+├── .env                       # 环境变量
 ├── .gitignore
 ├── remappings.txt
 └── foundry.toml
@@ -237,4 +237,6 @@ forge test --match-test test_flashLoan_USDC -vvv
 | Aave V3 Pool | `0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2` |
 | USDC | `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48` |
 
-完整地址列表参考 [Aave 官方文档](https://docs.aave.com/developers/deployed-contracts/v3-mainnet/ethereum)。
+完整地址列表参考 [Aave 官方文档](https://docs.aave.com/developers/deployed-contracts/v3-mainnet/ethereum)
+
+相关连接： [Defi-PoC-lab: 闪电贷攻击](https://starkxuns-organization.gitbook.io/defi-poc-lab/flashloan-based-attack-chains/shan-dian-dai-zu-he-gong-ji)
